@@ -2,7 +2,7 @@
 
 **Author:** Sunit Sah  
 **Module:** CET138 Full Stack Development  
-**Live Demo:** _([add your UoS webspace URL here](https://sunit127.github.io/CET138-ePortfolio/))_  
+**Live Demo:** (https://sunit127.github.io/CET138-ePortfolio/)) 
 **Repo:** _(https://github.com/Sunit127/CET138-ePortfolio.git)_
 
 ## Overview
