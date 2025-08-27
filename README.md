@@ -2,8 +2,8 @@
 
 **Author:** Sunit Sah  
 **Module:** CET138 Full Stack Development  
-**Live Demo:** _(add your UoS webspace URL here)_  
-**Repo:** _(add your GitHub repo URL here)_
+**Live Demo:** _([add your UoS webspace URL here](https://sunit127.github.io/CET138-ePortfolio/))_  
+**Repo:** _(https://github.com/Sunit127/CET138-ePortfolio.git)_
 
 ## Overview
 This portfolio demonstrates the core web technologies assessed in Assignment 1:
