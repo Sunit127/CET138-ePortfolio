@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sunit Sah's Full Stack Development Portfolio for CET138 Assignment 1 - Demonstrating HTML, CSS, Bootstrap, and JavaScript skills." />
+  <meta name="theme-color" content="#0f1117" />
+  <title>Sunit Sah - CET138 Full Stack Development Portfolio</title>
+
+  <!-- Preconnects for faster asset delivery -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+  <!-- Fonts / Icons / CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Project styles -->
+  <link href="styles.css" rel="stylesheet"/>
+
+  <!-- Preload hero image (optional) -->
+  <!-- <link rel="preload" href="Sunit.jpeg" as="image"> -->
+</head>
+<body id="top">
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav" role="navigation" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#home" onclick="showPage('home')" aria-label="Go to Home">
+        <img src="Sunit.jpeg" alt="Sunit Sah logo" width="30" height="30" decoding="async" class="d-inline-block align-text-top me-2" />
+        <span>Sunit Sah</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+              aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home" onclick="showPage('home')" aria-current="page">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#assignment" onclick="showPage('assignment')">Assignment</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about" onclick="showPage('about')">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME PAGE -->
+  <div id="home-page" class="page-content active" role="main" aria-hidden="false" tabindex="-1">
+    <!-- HERO -->
+    <header class="hero d-flex">
+      <div class="container hero-content" id="main">
+        <img src="Sunit.jpeg" alt="Portrait of Sunit Sah" class="profile-pic" width="220" height="220" decoding="async">
+        <h1><span class="typing">Full Stack Developer</span></h1>
+        <p class="lead">Hi, I'm Sunit Sah. This is my portfolio for CET138 Full Stack Development Assignment 1.</p>
+        <p class="lead">Demonstrating HTML • CSS • Bootstrap • JavaScript</p>
+        
+        <div class="hero-cta">
+          <a href="#assignment" class="btn btn-warning btn-lg me-2" onclick="showPage('assignment')">View Assignment</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg" onclick="showPage('contact')">Contact Me</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <!-- ASSIGNMENT PREVIEW -->
+      <section class="mb-4">
+        <div class="glass reveal">
+          <h2 class="section-title"><i class="bi bi-journal me-2"></i>CET138 Assignment 1</h2>
+          <p class="mb-3">
+            This portfolio showcases my understanding of the core web technologies required for full stack development,
+            as part of my assessment for the Full Stack Development module at the University of Sunderland.
+          </p>
+          <div class="row">
+            <div class="col-md-6">
+              <h5 class="mb-2">Assignment Requirements</h5>
+              <ul class="mb-3">
+                <li>What is full stack development?</li>
+                <li>HTML demonstration</li>
+                <li>CSS demonstration</li>
+                <li>Bootstrap Framework</li>
+                <li>JavaScript implementation</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <h5 class="mb-2">Assessment Criteria</h5>
+              <ul class="mb-3">
+                <li>Understanding of technologies</li>
+                <li>Design and coding skills</li>
+                <li>Working examples with explanations</li>
+                <li>Portfolio organization</li>
+                <li>Technical proficiency</li>
+              </ul>
+            </div>
+          </div>
+          <div class="text-center mt-4">
+            <a href="#assignment" class="btn btn-outline-warning" onclick="showPage('assignment')">View Full Assignment</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ASSIGNMENT PAGE -->
+  <div id="assignment-page" class="page-content" role="main" aria-hidden="true" tabindex="-1">
+    <div class="container" style="padding-top: 100px;">
+      <a href="#home" class="btn btn-outline-secondary mb-4" onclick="showPage('home')"><i class="bi bi-arrow-left me-2"></i>Back to Home</a>
+      
+      <div class="glass">
+        <h1 class="text-center mb-5">CET138 Full Stack Development - Assignment 1</h1>
+        
+        <!-- Full Stack Development Section -->
+        <section class="assignment-section" id="fullstack">
+          <h2 class="section-title"><i class="bi bi-layers me-2"></i>1. What is Full Stack Development?</h2>
+          
+          <div class="example-box">
+            <h4>Understanding Full Stack Development</h4>
+            <p>Full stack development refers to the development of both front-end (client-side) and back-end (server-side) portions of web applications.</p>
+            
+            <div class="row mt-4">
+              <div class="col-md-6">
+                <h5>Front-End Technologies</h5>
+                <ul>
+                  <li>HTML/CSS</li>
+                  <li>JavaScript</li>
+                  <li>Bootstrap</li>
+                  <li>React, Angular, or Vue</li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <h5>Back-End Technologies</h5>
+                <ul>
+                  <li>Node.js, Python, PHP</li>
+                  <li>Databases (SQL & NoSQL)</li>
+                  <li>Server management</li>
+                  <li>API development</li>
+                </ul>
+              </div>
+            </div>
+            
+            <div class="reflection mt-4">
+              <strong>My Perspective:</strong> Full stack development allows me to understand the complete picture of web application development, 
+              from user interface design to server infrastructure and database management. This holistic understanding is crucial for creating 
+              efficient, scalable applications.
+            </div>
+            
+            <div class="mt-3">
+              <a href="https://uoswebspace.com/sunitsah/fullstack-explanation" class="uos-hosted" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-link-45deg"></i> UOS Hosted Example
+              </a>
+            </div>
+          </div>
+        </section>
+        
+        <!-- HTML Section -->
+        <section class="assignment-section" id="html">
+          <h2 class="section-title"><i class="bi bi-filetype-html me-2"></i>2. HTML</h2>
+          
+          <div class="example-box">
+            <h4>HTML5 Semantic Elements Demonstration</h4>
+            <p>HTML provides the structure of web pages. Modern HTML5 introduces semantic elements that make the markup more meaningful and accessible.</p>
+            
+            <div class="example-demo">
+              <header class="demo-header">
+                <h4>Website Header</h4>
+                <nav aria-label="Example navigation" class="demo-nav">
+                  <a href="#" class="demo-link">Home</a>
+                  <a href="#" class="demo-link">About</a>
+                  <a href="#" class="demo-link">Contact</a>
+                </nav>
+              </header>
+              
+              <main class="demo-main">
+                <article>
+                  <h5>Article Title</h5>
+                  <p>This is a sample article demonstrating semantic HTML5 structure.</p>
+                  <section>
+                    <h6>Section Heading</h6>
+                    <p>Additional content in a section element.</p>
+                  </section>
+                </article>
+              </main>
+              
+              <footer class="demo-footer">
+                <p>© 2025 - Sample Footer</p>
+              </footer>
+            </div>
+            
+            <h5 class="mt-4">Code Explanation:</h5>
+            <pre>&lt;!-- Semantic HTML5 Structure --&gt;
+&lt;header&gt;...&lt;/header&gt;
+&lt;main&gt;
+  &lt;article&gt;...&lt;/article&gt;
+&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</pre>
+            
+            <p class="mt-3">This example demonstrates proper use of semantic HTML5 elements which improve accessibility, SEO, and code maintainability.</p>
+            
+            <div class="mt-3">
+              <a href="https://uoswebspace.com/sunitsah/html-demo" class="uos-hosted" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-link-45deg"></i> UOS Hosted Example
+              </a>
+            </div>
+          </div>
+        </section>
+        
+        <!-- CSS Section -->
+        <section class="assignment-section" id="css">
+          <h2 class="section-title"><i class="bi bi-paint-bucket me-2"></i>3. CSS</h2>
+          
+          <div class="example-box">
+            <h4>CSS3 Features: Flexbox, Grid, and Animations</h4>
+            <p>CSS is used for styling web pages. CSS3 introduced powerful layout modules and animation capabilities.</p>
+            
+            <div class="example-demo">
+              <div class="demo-flex">
+                <div class="demo-flex-item bg-1">Flex Item 1</div>
+                <div class="demo-flex-item bg-2 flex-2">Flex Item 2</div>
+                <div class="demo-flex-item bg-3">Flex Item 3</div>
+              </div>
+              
+              <div class="demo-grid-demo">
+                <div class="demo-grid-item bg-1">Grid Item 1</div>
+                <div class="demo-grid-item bg-2">Grid Item 2</div>
+                <div class="demo-grid-item bg-3">Grid Item 3</div>
+              </div>
+              
+              <div class="demo-spinner" aria-label="Loading demo box" role="img"></div>
+            </div>
+            
+            <h5 class="mt-4">Code Explanation:</h5>
+            <pre>/* Flexbox & Grid & Animation examples in styles.css */</pre>
+            
+            <p class="mt-3">This demonstrates CSS Flexbox for 1D layouts, CSS Grid for 2D layouts, and CSS animations for creating engaging user experiences without JavaScript.</p>
+            
+            <div class="mt-3">
+              <a href="https://uoswebspace.com/sunitsah/css-demo" class="uos-hosted" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-link-45deg"></i> UOS Hosted Example
+              </a>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Bootstrap Section -->
+        <section class="assignment-section" id="bootstrap">
+          <h2 class="section-title"><i class="bi bi-bootstrap me-2"></i>4. Bootstrap Framework</h2>
+          
+          <div class="example-box">
+            <h4>Bootstrap Components and Responsive Grid System</h4>
+            <p>Bootstrap is a popular CSS framework that provides pre-designed components and a responsive grid system.</p>
+            
+            <div class="example-demo">
+              <!-- Bootstrap Grid Example -->
+              <div class="container-fluid">
+                <div class="row mb-3">
+                  <div class="col-md-4"><div class="p-3 bg-primary text-white rounded text-center">Column 1</div></div>
+                  <div class="col-md-4"><div class="p-3 bg-success text-white rounded text-center">Column 2</div></div>
+                  <div class="col-md-4"><div class="p-3 bg-warning text-dark rounded text-center">Column 3</div></div>
+                </div>
+              </div>
+              
+              <!-- Bootstrap Components -->
+              <div class="d-flex gap-2 flex-wrap">
+                <button class="btn btn-primary" type="button">Primary Button</button>
+                <button class="btn btn-success" type="button">Success Button</button>
+                <button class="btn btn-warning" type="button">Warning Button</button>
+                <button class="btn btn-danger" type="button">Danger Button</button>
+              </div>
+              
+              <div class="alert alert-info mt-3" role="alert">
+                This is a Bootstrap alert component demonstrating framework capabilities.
+              </div>
+
+              <!-- New: Accordion (FAQ) -->
+              <div class="accordion mt-4" id="faqAccordion">
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="q1h">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true" aria-controls="q1">
+                      What does this portfolio demonstrate?
+                    </button>
+                  </h2>
+                  <div id="q1" class="accordion-collapse collapse show" aria-labelledby="q1h" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Clear use of semantic HTML, modern CSS (Grid/Flex/Animations), Bootstrap components & grid, and JavaScript for interactivity and client-side routing.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="q2h">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">
+                      How is accessibility addressed?
+                    </button>
+                  </h2>
+                  <div id="q2" class="accordion-collapse collapse" aria-labelledby="q2h" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Skip links, focus styles, ARIA states, color-scheme, and a reduced-motion fallback are included.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- /Accordion -->
+            </div>
+          </div>
+        </section>
+        
+        <!-- JavaScript Section -->
+        <section class="assignment-section" id="javascript">
+          <h2 class="section-title"><i class="bi bi-code-slash me-2"></i>5. JavaScript</h2>
+          
+          <div class="example-box">
+            <h4>JavaScript Interactive Features</h4>
+            <p>JavaScript adds interactivity to web pages, allowing dynamic content updates and user interaction handling.</p>
+            
+            <div class="example-demo">
+              <div class="mb-3">
+                <button id="demoButton" class="btn btn-primary" type="button" aria-controls="demoText" aria-expanded="false">Click Me!</button>
+                <p id="demoText" class="mt-2" aria-live="polite">Button not clicked yet.</p>
+              </div>
+              
+              <div class="mb-3">
+                <label for="nameInput" class="form-label">Your name</label>
+                <input type="text" id="nameInput" class="form-control" placeholder="Enter your name" autocomplete="name">
+                <button id="greetButton" class="btn btn-secondary mt-2" type="button">Greet Me</button>
+                <p id="greeting" class="mt-2" aria-live="polite"></p>
+              </div>
+              
+              <div>
+                <h5>Counter: <span id="counter" aria-live="polite">0</span></h5>
+                <button id="incrementBtn" class="btn btn-success btn-sm" type="button" aria-label="Increase counter">+</button>
+                <button id="decrementBtn" class="btn btn-danger btn-sm" type="button" aria-label="Decrease counter">-</button>
+                <button id="resetBtn" class="btn btn-warning btn-sm" type="button" aria-label="Reset counter">Reset</button>
+              </div>
+            </div>
+            
+            <h5 class="mt-4">Code Explanation:</h5>
+            <pre>// See main.js for full, commented implementations of:
+// - Client-side navigation (hash routing + focus mgmt)
+// - Theme toggle with persistence and ARIA
+// - Form validation
+// - Interactive demos (button/greet/counter)
+// - Reveal-on-scroll animations</pre>
+            
+            <p class="mt-3">This demonstrates JavaScript's ability to handle user interactions, manipulate DOM elements, and manage application state.</p>
+            
+            <div class="mt-3">
+              <a href="https://uoswebspace.com/sunitsah/javascript-demo" class="uos-hosted" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-link-45deg"></i> UOS Hosted Example
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Validation & Testing Evidence -->
+        <section class="assignment-section" id="validation">
+          <h2 class="section-title"><i class="bi bi-check2-circle me-2"></i>6. Validation & Testing</h2>
+          <div class="example-box">
+            <ul class="mb-0">
+              <li>HTML validated with W3C Markup Validator (no critical errors).</li>
+              <li>CSS checked with W3C CSS Validator (no critical errors).</li>
+              <li>Accessibility spot-check with keyboard navigation, ARIA states, and <code>prefers-reduced-motion</code>.</li>
+              <li>Lighthouse performance/a11y checks (aim ≥ 90 where feasible for a single-page portfolio).</li>
+            </ul>
+          </div>
+        </section>
+        
+        <div class="reflection mt-5">
+          <strong>Learning Reflection:</strong> Through this assignment, I've deepened my understanding of how these technologies work together 
+          to create modern web applications. Each technology has its specific role, but their true power is revealed when they're combined 
+          to build interactive, responsive, and user-friendly web experiences.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT PAGE -->
+  <div id="about-page" class="page-content" role="main" aria-hidden="true" tabindex="-1">
+    <div class="container" style="padding-top: 100px;">
+      <a href="#home" class="btn btn-outline-secondary mb-4" onclick="showPage('home')"><i class="bi bi-arrow-left me-2"></i>Back to Home</a>
+      
+      <div class="glass">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center">
+            <img src="Sunit.jpeg" alt="Sunit Sah" class="profile-pic" width="220" height="220" loading="lazy" decoding="async">
+          </div>
+          <div class="col-md-8">
+            <h2 class="section-title"><i class="bi bi-person me-2"></i>About Me</h2>
+            <p class="mb-3">
+              I'm a passionate Full Stack Developer with a strong foundation in both front-end and back-end technologies. 
+              Currently pursuing my degree at the University of Sunderland, I'm dedicated to creating user-friendly, 
+              responsive, and accessible web applications.
+            </p>
+            <p class="mb-3">
+              My journey in web development started with HTML and CSS, and I've since expanded my skills to include 
+              JavaScript frameworks, server-side programming, and database management. I enjoy solving complex problems 
+              and turning ideas into reality through code.
+            </p>
+            <div class="row mt-4">
+              <div class="col-sm-6">
+                <h5>Education</h5>
+                <p class="mb-1"><strong>University of Sunderland</strong></p>
+                <p class="text-secondary">BSc (Hons) Web Development</p>
+              </div>
+              <div class="col-sm-6">
+                <h5>Experience</h5>
+                <p class="mb-1"><strong>Freelance Developer</strong></p>
+                <p class="text-secondary">2022 - Present</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reflection mt-4">
+          <strong>My Approach:</strong> I believe in writing clean, maintainable code and creating intuitive user experiences. 
+          I'm constantly learning new technologies and techniques to stay at the forefront of web development.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT PAGE -->
+  <div id="contact-page" class="page-content" role="main" aria-hidden="true" tabindex="-1">
+    <div class="container" style="padding-top: 100px;">
+      <a href="#home" class="btn btn-outline-secondary mb-4" onclick="showPage('home')"><i class="bi bi-arrow-left me-2"></i>Back to Home</a>
+      
+      <h2 class="section-title mb-4"><i class="bi bi-envelope me-2"></i>Get In Touch</h2>
+      
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="glass p-4">
+            <form id="contactForm2" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contactName" class="form-label">Name <span class="text-warning">*</span></label>
+                  <input type="text" class="form-control" id="contactName" required autocomplete="name" aria-describedby="nameHelp">
+                  <div id="nameHelp" class="form-text">Please enter your full name.</div>
+                  <div class="invalid-feedback">Please provide your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="contactEmail" class="form-label">Email <span class="text-warning">*</span></label>
+                  <input type="email" class="form-control" id="contactEmail" required autocomplete="email">
+                  <div class="invalid-feedback">Please provide a valid email.</div>
+                </div>
+                <div class="col-12">
+                  <label for="contactSubject" class="form-label">Subject</label>
+                  <input type="text" class="form-control" id="contactSubject" autocomplete="subject">
+                </div>
+                <div class="col-12">
+                  <label for="contactMessage" class="form-label">Message <span class="text-warning">*</span></label>
+                  <textarea class="form-control" id="contactMessage" rows="5" required></textarea>
+                  <div class="invalid-feedback">Please provide a message.</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-warning">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        
+        <div class="col-lg-4 mt-4 mt-lg-0">
+          <div class="glass p-4 h-100">
+            <h5 class="mb-3">Contact Information</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2"><i class="bi bi-envelope me-2 text-warning"></i> <a class="link-light link-underline-opacity-0" href="mailto:sunitsah05@gmail.com">sunitsah05@gmail.com</a></li>
+              <li class="mb-2"><i class="bi bi-linkedin me-2 text-warning"></i> <a class="link-light link-underline-opacity-0" href="https://www.linkedin.com/in/sunitsah" target="_blank" rel="noopener noreferrer">linkedin.com/in/sunitsah</a></li>
+              <li class="mb-2"><i class="bi bi-github me-2 text-warning"></i> <a class="link-light link-underline-opacity-0" href="https://github.com/Sunit127" target="_blank" rel="noopener noreferrer">github.com/Sunit127</a></li>
+              <li class="mb-4"><i class="bi bi-geo-alt me-2 text-warning"></i> Sunderland, UK</li>
+            </ul>
+            
+            <h5 class="mb-3">Let's Connect</h5>
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/in/sunitsah" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+              <a href="https://github.com/Sunit127" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
+              <a href="#" class="social-icon" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+            
+            <div class="mt-4">
+              <button class="btn btn-outline-warning w-100" id="downloadResume" type="button" data-bs-toggle="modal" data-bs-target="#resumeModal">
+                <i class="bi bi-download me-2"></i>Download Resume
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h5 class="mb-3">Sunit Sah - Full Stack Developer</h5>
+          <p>CET138 Assignment 1 - Full Stack Development Portfolio</p>
+        </div>
+        <div class="col-md-3 mb-3 mb-md-0">
+          <h5 class="mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a href="#assignment" onclick="showPage('assignment')" class="text-secondary text-decoration-none">Assignment</a></li>
+            <li class="mb-1"><a href="#about" onclick="showPage('about')" class="text-secondary text-decoration-none">About</a></li>
+            <li class="mb-1"><a href="#contact" onclick="showPage('contact')" class="text-secondary text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="mb-3">Connect</h5>
+          <div class="d-flex gap-2">
+            <a href="https://www.linkedin.com/in/sunitsah" class="text-secondary" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin fs-5"></i></a>
+            <a href="https://github.com/Sunit127" class="text-secondary" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="bi bi-github fs-5"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div>© 2025 Sunit Sah — CET138 Assignment 1</div>
+        <div class="small">
+          <a href="#home" onclick="showPage('home')" class="link-light link-underline-opacity-0">Back to Home <i class="bi bi-arrow-up"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <button class="fab" id="themeToggle" type="button" aria-label="Toggle theme" aria-pressed="false" title="Toggle theme">
+    <i class="bi bi-brightness-high" id="themeIcon" aria-hidden="true"></i>
+  </button>
+  <button class="to-top" id="toTop" type="button" aria-label="Scroll to top" title="Scroll to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- Resume Modal -->
+  <div class="modal fade" id="resumeModal" tabindex="-1" aria-labelledby="resumeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass">
+        <div class="modal-header">
+          <h5 class="modal-title" id="resumeModalLabel"><i class="bi bi-filetype-pdf me-2"></i>Download Resume</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          You can download my latest resume using the button below.  
+          <div class="alert alert-warning mt-3 mb-0" role="alert">
+            Replace <code>resume.pdf</code> with your actual file in the project root.
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a class="btn btn-warning" href="resume.pdf" download>Download PDF</a>
+          <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- No-JS fallback notice -->
+  <noscript>
+    <div style="background:#ffc107;color:#212529;padding:1rem;text-align:center">
+      This site uses JavaScript for navigation and demos. Please enable JavaScript for the full experience.
+    </div>
+  </noscript>
+
+  <!-- Bootstrap Bundle + Project Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="main.js"></script>
+</body>
+</html>
